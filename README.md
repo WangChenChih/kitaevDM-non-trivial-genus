@@ -1,29 +1,44 @@
-# Reduced Density Matrices for Subsystems with Holes
+# Reduced Density Matrix of Subsystems with Non-trivial Genus in the Kitaev Model
 
-This repository contains the code and supporting materials for studying the reduced density matrix (RDM) of subsystems whose topology is not simply connected. The project focuses on how the topology of a subsystem is reflected in the structure of the reduced density matrix and the corresponding entanglement spectrum in the Kitaev model.
+## Introduction
 
-The repository currently contains the following main directories:
+This repository contains the manuscript and supplementary materials for a study of the reduced density matrix (RDM) of subsystems with non-trivial topology in the Kitaev model.
 
-- `DM-blocks_hole/` — materials/code related to the reduced-density-matrix blocks for subsystems with holes.
-- `references/` — reference materials.
+The reduced density matrix provides a powerful framework for investigating quantum correlations and entanglement in many-body quantum systems. In particular, studying the RDM of a subsystem with non-trivial genus, such as a region containing one or more holes, offers a way to explore how the topology of a subsystem is reflected in its quantum entanglement structure.
 
-Please consult the files in these directories for the specific implementation details and any file-level instructions. 
-<!-- The README intentionally does not assume a particular programming language, dependency list, or execution command that is not documented in the repository. -->
+In this work, we investigate the reduced density matrix of subsystems with holes in the Kitaev model, an exactly solvable model of a quantum spin liquid. By examining subsystems with non-trivial genus, we aim to understand the interplay between the topological properties of the subsystem and the structure of its reduced density matrix.
 
-## How to cite this repository
-If you use the code or other materials in this repository, please cite the repository itself:
+The analysis provides a framework for studying quantum entanglement in topologically non-trivial subsystems and offers insights into the role of subsystem geometry and topology in quantum spin liquids.
+
+## Repository contents
+
+* `DM-blocks_hole/`: Materials related to the reduced density matrix of subsystems containing holes.
+* `references/`: References and related materials used in the study.
+
+## How to cite
+
+If you use the ideas or results presented in this work, please cite the manuscript:
+
 ```bibtex
-@misc{Wang_kitaevDM_non_trivial_genus,
+@misc{Wang_KitaevDM_NontrivialGenus,
   author       = {Wang, Chen-Chih},
-  title        = {{kitaevDM-non-trivial-genus}: The reduced density matrix of subsystems with holes (non-trivial genus number)},
-  howpublished = {\url{https://github.com/WangChenChih/kitaevDM-non-trivial-genus}},
+  title        = {Reduced Density Matrix of Subsystems with Non-trivial Genus in the Kitaev Model},
+  howpublished = {Manuscript},
   year         = {2026},
-  note         = {GitHub repository, accessed 2026-12-12}
+  url          = {https://github.com/WangChenChih/kitaevDM-non-trivial-genus}
 }
 ```
-For the associated research, please refer to:
 
-**Chen-Chih Wang, Yi-Ping Huang, and Sungkit Yip**, “Exact organization of density matrices and entanglement structure in the Kitaev spin liquid,” *Physical Review B* **114**, 305105 (2026).
+You may also cite the repository directly:
 
-- Journal article: https://doi.org/10.1103/cvny-cwj5
-- arXiv: https://arxiv.org/abs/2605.18002
+```bibtex
+@misc{Wang_KitaevDM_NontrivialGenus_Code,
+  author       = {Wang, Chen-Chih},
+  title        = {Reduced Density Matrix of Subsystems with Non-trivial Genus in the Kitaev Model},
+  howpublished = {GitHub repository},
+  year         = {2026},
+  url          = {https://github.com/WangChenChih/kitaevDM-non-trivial-genus}
+}
+```
+
+Please check this repository for updates to the manuscript and citation information.
