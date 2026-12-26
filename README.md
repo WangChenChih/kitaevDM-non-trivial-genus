@@ -10,6 +10,8 @@ In this work, we investigate the reduced density matrix of subsystems with holes
 
 The analysis provides a framework for studying quantum entanglement in topologically non-trivial subsystems and offers insights into the role of subsystem geometry and topology in quantum spin liquids.
 
+Click [here](./DM-blocks_hole/DM_hole.pdf) to see the manuscript for more details of this research.
+
 ## Repository contents
 
 * `DM-blocks_hole/`: Materials related to the reduced density matrix of subsystems containing holes.
